@@ -1,4 +1,4 @@
-# health-insurance-claims-analytics# Health Insurance Claims Analytics (TPA, India)
+# Health Insurance Claims Analytics (TPA, India)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vaibhavshelkee10/health-insurance-claims-analytics/blob/main/Health_Insurance_Claims_Analytics.ipynb)
 [![View on nbviewer](https://img.shields.io/badge/view-nbviewer-orange)](https://nbviewer.org/github/vaibhavshelkee10/health-insurance-claims-analytics/blob/main/Health_Insurance_Claims_Analytics.ipynb)
