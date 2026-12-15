@@ -75,6 +75,7 @@ A full data dictionary is in section 2.1 of the notebook.
 3. Audit the flagged nursing homes and review High-band claims before payment
    (Findings 8 and 9).
 
+
 The notebook (section 19) lists 7 recommendations, each tied to a finding.
 
 ## Repository structure
