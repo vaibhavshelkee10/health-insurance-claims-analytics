@@ -68,10 +68,6 @@ A full data dictionary is in section 2.1 of the notebook.
    capture **17%** of fraud-proxy rejections (lift **5.7x** vs the Low band), suggesting
    auditors start with the High band. Directional only: the proxy has 143 cases.
 
-![Hospitals with the highest share of high-risk claims](images/hospital_audit_risk.png)
-
-![Rejection rate by policy tenure](images/rejection_by_policy_tenure.png)
-
 ## Recommendations
 1. Add a mandatory document checklist at claim submission (Finding 1).
 2. Send waiting-period and pre-existing-disease reminders at policy issue and renewal
