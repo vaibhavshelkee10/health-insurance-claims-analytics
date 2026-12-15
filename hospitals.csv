@@ -1,0 +1,161 @@
+hospital_id,hospital_name,hospital_type,city,state,city_tier,network_status,bed_count
+HSP1000,"Greenleaf Multispeciality Hospital, Kochi",Corporate Chain,Kochi,Kerala,Tier 2,Network,503
+HSP1001,"Metro Nursing Home, Coimbatore",Nursing Home,Coimbatore,Tamil Nadu,Tier 2,Network,31
+HSP1002,"Sahyadri View Multispeciality Hospital, Pune",Corporate Chain,Pune,Maharashtra,Tier 1,Network,680
+HSP1003,"Amrit Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Non-Network,332
+HSP1004,"Nirmal Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,30
+HSP1005,"Pragati Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Non-Network,551
+HSP1006,"Shanti Government Hospital, Delhi",Government,Delhi,Delhi,Metro,Network,347
+HSP1007,"Sahyadri View Nursing Home, Lucknow",Nursing Home,Lucknow,Uttar Pradesh,Tier 2,Network,79
+HSP1008,"Unity Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Non-Network,607
+HSP1009,"Greenleaf Multispeciality Hospital, Lucknow",Corporate Chain,Lucknow,Uttar Pradesh,Tier 2,Non-Network,387
+HSP1010,"Sahyadri View Charitable Trust Hospital, Bengaluru",Trust / Charitable,Bengaluru,Karnataka,Metro,Non-Network,486
+HSP1011,"Greenleaf Multispeciality Hospital, Pune",Corporate Chain,Pune,Maharashtra,Tier 1,Network,408
+HSP1012,"Aashirwad Nursing Home, Coimbatore",Nursing Home,Coimbatore,Tamil Nadu,Tier 2,Network,67
+HSP1013,"Amrit Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Network,18
+HSP1014,"Aashirwad Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Non-Network,35
+HSP1015,"Pragati Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Non-Network,70
+HSP1016,"Unity Nursing Home, Bhubaneswar",Nursing Home,Bhubaneswar,Odisha,Tier 2,Network,69
+HSP1017,"Amrit Government Hospital, Bengaluru",Government,Bengaluru,Karnataka,Metro,Non-Network,365
+HSP1018,"CarePoint Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,18
+HSP1019,"Medwell Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Non-Network,48
+HSP1020,"Shanti Charitable Trust Hospital, Pune",Trust / Charitable,Pune,Maharashtra,Tier 1,Network,192
+HSP1021,"Unity Government Hospital, Lucknow",Government,Lucknow,Uttar Pradesh,Tier 2,Non-Network,412
+HSP1022,"Nirmal Government Hospital, Hyderabad",Government,Hyderabad,Telangana,Metro,Non-Network,107
+HSP1023,"Lifeline Charitable Trust Hospital, Jaipur",Trust / Charitable,Jaipur,Rajasthan,Tier 2,Network,387
+HSP1024,"Sunrise Charitable Trust Hospital, Hyderabad",Trust / Charitable,Hyderabad,Telangana,Metro,Network,320
+HSP1025,"Shanti Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,26
+HSP1026,"Medwell Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Network,195
+HSP1027,"Medwell Multispeciality Hospital, Bengaluru",Corporate Chain,Bengaluru,Karnataka,Metro,Network,214
+HSP1028,"Jeevan Jyoti Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Network,487
+HSP1029,"Sunrise Multispeciality Hospital, Jaipur",Corporate Chain,Jaipur,Rajasthan,Tier 2,Network,258
+HSP1030,"Sanjeevani Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,335
+HSP1031,"Sanjeevani Nursing Home, Chennai",Nursing Home,Chennai,Tamil Nadu,Metro,Non-Network,29
+HSP1032,"Nirmal Nursing Home, Visakhapatnam",Nursing Home,Visakhapatnam,Andhra Pradesh,Tier 2,Non-Network,54
+HSP1033,"Medwell Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Network,52
+HSP1034,"Unity Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,312
+HSP1035,"Aashirwad Nursing Home, Hyderabad",Nursing Home,Hyderabad,Telangana,Metro,Network,58
+HSP1036,"CarePoint Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Non-Network,48
+HSP1037,"Sunrise Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,653
+HSP1038,"Amrit Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Network,226
+HSP1039,"Jeevan Jyoti Multispeciality Hospital, Chandigarh",Corporate Chain,Chandigarh,Chandigarh,Tier 2,Network,387
+HSP1040,"Shanti Multispeciality Hospital, Indore",Corporate Chain,Indore,Madhya Pradesh,Tier 2,Network,526
+HSP1041,"Greenleaf Multispeciality Hospital, Jaipur",Corporate Chain,Jaipur,Rajasthan,Tier 2,Network,499
+HSP1042,"Jeevan Jyoti Multispeciality Hospital, Coimbatore",Corporate Chain,Coimbatore,Tamil Nadu,Tier 2,Non-Network,277
+HSP1043,"City Multispeciality Hospital, Nagpur",Corporate Chain,Nagpur,Maharashtra,Tier 2,Network,313
+HSP1044,"Amrit Nursing Home, Jaipur",Nursing Home,Jaipur,Rajasthan,Tier 2,Network,48
+HSP1045,"Aashirwad Nursing Home, Ahmedabad",Nursing Home,Ahmedabad,Gujarat,Tier 1,Non-Network,42
+HSP1046,"Shanti Nursing Home, Kochi",Nursing Home,Kochi,Kerala,Tier 2,Non-Network,64
+HSP1047,"Jeevan Jyoti Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Non-Network,57
+HSP1048,"Jeevan Jyoti Nursing Home, Kochi",Nursing Home,Kochi,Kerala,Tier 2,Network,47
+HSP1049,"CarePoint Charitable Trust Hospital, Kochi",Trust / Charitable,Kochi,Kerala,Tier 2,Network,431
+HSP1050,"Metro Nursing Home, Ahmedabad",Nursing Home,Ahmedabad,Gujarat,Tier 1,Network,76
+HSP1051,"Lifeline Multispeciality Hospital, Mumbai",Corporate Chain,Mumbai,Maharashtra,Metro,Non-Network,526
+HSP1052,"Sahyadri View Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,40
+HSP1053,"Suraksha Multispeciality Hospital, Chennai",Corporate Chain,Chennai,Tamil Nadu,Metro,Network,241
+HSP1054,"Lifeline Multispeciality Hospital, Pune",Corporate Chain,Pune,Maharashtra,Tier 1,Non-Network,603
+HSP1055,"CarePoint Government Hospital, Mumbai",Government,Mumbai,Maharashtra,Metro,Non-Network,456
+HSP1056,"CarePoint Charitable Trust Hospital, Mumbai",Trust / Charitable,Mumbai,Maharashtra,Metro,Network,420
+HSP1057,"Lifeline Charitable Trust Hospital, Ahmedabad",Trust / Charitable,Ahmedabad,Gujarat,Tier 1,Network,401
+HSP1058,"Unity Multispeciality Hospital, Chandigarh",Corporate Chain,Chandigarh,Chandigarh,Tier 2,Network,456
+HSP1059,"Amrit Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Non-Network,50
+HSP1060,"Lifeline Charitable Trust Hospital, Pune",Trust / Charitable,Pune,Maharashtra,Tier 1,Non-Network,178
+HSP1061,"Nirmal Charitable Trust Hospital, Hyderabad",Trust / Charitable,Hyderabad,Telangana,Metro,Network,355
+HSP1062,"Sunrise Multispeciality Hospital, Mumbai",Corporate Chain,Mumbai,Maharashtra,Metro,Non-Network,562
+HSP1063,"CarePoint Charitable Trust Hospital, Coimbatore",Trust / Charitable,Coimbatore,Tamil Nadu,Tier 2,Network,405
+HSP1064,"Pragati Charitable Trust Hospital, Indore",Trust / Charitable,Indore,Madhya Pradesh,Tier 2,Network,75
+HSP1065,"Amrit Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,19
+HSP1066,"City Nursing Home, Kochi",Nursing Home,Kochi,Kerala,Tier 2,Network,72
+HSP1067,"CarePoint Nursing Home, Hyderabad",Nursing Home,Hyderabad,Telangana,Metro,Network,78
+HSP1068,"Aashirwad Nursing Home, Kolkata",Nursing Home,Kolkata,West Bengal,Metro,Network,39
+HSP1069,"Shanti Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Non-Network,365
+HSP1070,"Sunrise Government Hospital, Delhi",Government,Delhi,Delhi,Metro,Non-Network,273
+HSP1071,"Metro Multispeciality Hospital, Bengaluru",Corporate Chain,Bengaluru,Karnataka,Metro,Network,511
+HSP1072,"Metro Nursing Home, Patna",Nursing Home,Patna,Bihar,Tier 2,Network,69
+HSP1073,"Navjeevan Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,573
+HSP1074,"Aashirwad Multispeciality Hospital, Bengaluru",Corporate Chain,Bengaluru,Karnataka,Metro,Non-Network,189
+HSP1075,"Unity Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Non-Network,245
+HSP1076,"Jeevan Jyoti Multispeciality Hospital, Pune",Corporate Chain,Pune,Maharashtra,Tier 1,Network,408
+HSP1077,"Metro Charitable Trust Hospital, Bengaluru",Trust / Charitable,Bengaluru,Karnataka,Metro,Non-Network,354
+HSP1078,"Amrit Charitable Trust Hospital, Nagpur",Trust / Charitable,Nagpur,Maharashtra,Tier 2,Network,65
+HSP1079,"Jeevan Jyoti Nursing Home, Kolkata",Nursing Home,Kolkata,West Bengal,Metro,Network,70
+HSP1080,"Nirmal Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,150
+HSP1081,"CarePoint Nursing Home, Ahmedabad",Nursing Home,Ahmedabad,Gujarat,Tier 1,Non-Network,21
+HSP1082,"Aashirwad Multispeciality Hospital, Kochi",Corporate Chain,Kochi,Kerala,Tier 2,Non-Network,420
+HSP1083,"CarePoint Multispeciality Hospital, Visakhapatnam",Corporate Chain,Visakhapatnam,Andhra Pradesh,Tier 2,Network,260
+HSP1084,"Unity Government Hospital, Chennai",Government,Chennai,Tamil Nadu,Metro,Network,300
+HSP1085,"Greenleaf Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Non-Network,38
+HSP1086,"Nirmal Government Hospital, Kolkata",Government,Kolkata,West Bengal,Metro,Network,140
+HSP1087,"Amrit Charitable Trust Hospital, Hyderabad",Trust / Charitable,Hyderabad,Telangana,Metro,Network,230
+HSP1088,"Metro Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,256
+HSP1089,"Navjeevan Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,49
+HSP1090,"Metro Charitable Trust Hospital, Hyderabad",Trust / Charitable,Hyderabad,Telangana,Metro,Network,249
+HSP1091,"Amrit Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,254
+HSP1092,"Lotus Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,360
+HSP1093,"Sanjeevani Nursing Home, Kochi",Nursing Home,Kochi,Kerala,Tier 2,Network,21
+HSP1094,"Sunrise Charitable Trust Hospital, Mumbai",Trust / Charitable,Mumbai,Maharashtra,Metro,Non-Network,220
+HSP1095,"City Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,179
+HSP1096,"Sahyadri View Multispeciality Hospital, Kolkata",Corporate Chain,Kolkata,West Bengal,Metro,Non-Network,356
+HSP1097,"Suraksha Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Network,72
+HSP1098,"Metro Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Non-Network,456
+HSP1099,"Lotus Government Hospital, Bengaluru",Government,Bengaluru,Karnataka,Metro,Non-Network,90
+HSP1100,"Jeevan Jyoti Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,516
+HSP1101,"Sahyadri View Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Non-Network,30
+HSP1102,"Sahyadri View Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,324
+HSP1103,"Amrit Government Hospital, Kolkata",Government,Kolkata,West Bengal,Metro,Network,479
+HSP1104,"Suraksha Multispeciality Hospital, Bengaluru",Corporate Chain,Bengaluru,Karnataka,Metro,Network,191
+HSP1105,"Sanjeevani Government Hospital, Kolkata",Government,Kolkata,West Bengal,Metro,Network,388
+HSP1106,"Aashirwad Multispeciality Hospital, Ahmedabad",Corporate Chain,Ahmedabad,Gujarat,Tier 1,Network,686
+HSP1107,"Sahyadri View Multispeciality Hospital, Mumbai",Corporate Chain,Mumbai,Maharashtra,Metro,Network,695
+HSP1108,"Sanjeevani Nursing Home, Bhubaneswar",Nursing Home,Bhubaneswar,Odisha,Tier 2,Network,65
+HSP1109,"Lotus Nursing Home, Bhubaneswar",Nursing Home,Bhubaneswar,Odisha,Tier 2,Non-Network,58
+HSP1110,"Pragati Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,625
+HSP1111,"Nirmal Nursing Home, Indore",Nursing Home,Indore,Madhya Pradesh,Tier 2,Network,59
+HSP1112,"City Multispeciality Hospital, Chennai",Corporate Chain,Chennai,Tamil Nadu,Metro,Network,227
+HSP1113,"Sahyadri View Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Non-Network,77
+HSP1114,"Pragati Multispeciality Hospital, Hyderabad",Corporate Chain,Hyderabad,Telangana,Metro,Network,332
+HSP1115,"Metro Nursing Home, Chennai",Nursing Home,Chennai,Tamil Nadu,Metro,Network,28
+HSP1116,"Suraksha Government Hospital, Bengaluru",Government,Bengaluru,Karnataka,Metro,Non-Network,339
+HSP1117,"City Charitable Trust Hospital, Chennai",Trust / Charitable,Chennai,Tamil Nadu,Metro,Network,483
+HSP1118,"Aashirwad Multispeciality Hospital, Coimbatore",Corporate Chain,Coimbatore,Tamil Nadu,Tier 2,Non-Network,459
+HSP1119,"Shanti Charitable Trust Hospital, Coimbatore",Trust / Charitable,Coimbatore,Tamil Nadu,Tier 2,Network,339
+HSP1120,"Sunrise Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,42
+HSP1121,"Sanjeevani Multispeciality Hospital, Mumbai",Corporate Chain,Mumbai,Maharashtra,Metro,Network,384
+HSP1122,"Unity Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Network,53
+HSP1123,"Pragati Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,78
+HSP1124,"Shanti Nursing Home, Lucknow",Nursing Home,Lucknow,Uttar Pradesh,Tier 2,Network,55
+HSP1125,"Pragati Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,15
+HSP1126,"Jeevan Jyoti Nursing Home, Mumbai",Nursing Home,Mumbai,Maharashtra,Metro,Network,32
+HSP1127,"City Nursing Home, Jaipur",Nursing Home,Jaipur,Rajasthan,Tier 2,Non-Network,15
+HSP1128,"Arogya Nursing Home, Jaipur",Nursing Home,Jaipur,Rajasthan,Tier 2,Network,65
+HSP1129,"Aashirwad Charitable Trust Hospital, Ahmedabad",Trust / Charitable,Ahmedabad,Gujarat,Tier 1,Network,362
+HSP1130,"CarePoint Charitable Trust Hospital, Delhi",Trust / Charitable,Delhi,Delhi,Metro,Network,148
+HSP1131,"Shanti Nursing Home, Coimbatore",Nursing Home,Coimbatore,Tamil Nadu,Tier 2,Non-Network,51
+HSP1132,"Suraksha Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,57
+HSP1133,"Sanjeevani Multispeciality Hospital, Lucknow",Corporate Chain,Lucknow,Uttar Pradesh,Tier 2,Network,636
+HSP1134,"Arogya Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Non-Network,50
+HSP1135,"Suraksha Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Non-Network,16
+HSP1136,"Sanjeevani Multispeciality Hospital, Bengaluru",Corporate Chain,Bengaluru,Karnataka,Metro,Network,380
+HSP1137,"Suraksha Nursing Home, Hyderabad",Nursing Home,Hyderabad,Telangana,Metro,Non-Network,63
+HSP1138,"Metro Government Hospital, Kolkata",Government,Kolkata,West Bengal,Metro,Network,156
+HSP1139,"Arogya Government Hospital, Chennai",Government,Chennai,Tamil Nadu,Metro,Non-Network,342
+HSP1140,"Aashirwad Multispeciality Hospital, Mumbai",Corporate Chain,Mumbai,Maharashtra,Metro,Network,459
+HSP1141,"Sunrise Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Network,23
+HSP1142,"Jeevan Jyoti Multispeciality Hospital, Visakhapatnam",Corporate Chain,Visakhapatnam,Andhra Pradesh,Tier 2,Network,571
+HSP1143,"Jeevan Jyoti Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Non-Network,46
+HSP1144,"Lifeline Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,29
+HSP1145,"Greenleaf Nursing Home, Kolkata",Nursing Home,Kolkata,West Bengal,Metro,Non-Network,55
+HSP1146,"Arogya Multispeciality Hospital, Chandigarh",Corporate Chain,Chandigarh,Chandigarh,Tier 2,Network,473
+HSP1147,"Medwell Nursing Home, Jaipur",Nursing Home,Jaipur,Rajasthan,Tier 2,Non-Network,15
+HSP1148,"CarePoint Nursing Home, Patna",Nursing Home,Patna,Bihar,Tier 2,Network,50
+HSP1149,"Arogya Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,599
+HSP1150,"Amrit Nursing Home, Bhubaneswar",Nursing Home,Bhubaneswar,Odisha,Tier 2,Network,46
+HSP1151,"Aashirwad Nursing Home, Bengaluru",Nursing Home,Bengaluru,Karnataka,Metro,Network,46
+HSP1152,"Suraksha Multispeciality Hospital, Hyderabad",Corporate Chain,Hyderabad,Telangana,Metro,Network,342
+HSP1153,"City Multispeciality Hospital, Lucknow",Corporate Chain,Lucknow,Uttar Pradesh,Tier 2,Network,357
+HSP1154,"Jeevan Jyoti Multispeciality Hospital, Delhi",Corporate Chain,Delhi,Delhi,Metro,Network,617
+HSP1155,"Amrit Multispeciality Hospital, Pune",Corporate Chain,Pune,Maharashtra,Tier 1,Network,232
+HSP1156,"Aashirwad Nursing Home, Delhi",Nursing Home,Delhi,Delhi,Metro,Non-Network,43
+HSP1157,"Navjeevan Multispeciality Hospital, Nagpur",Corporate Chain,Nagpur,Maharashtra,Tier 2,Network,554
+HSP1158,"Metro Nursing Home, Pune",Nursing Home,Pune,Maharashtra,Tier 1,Network,34
+HSP1159,"Sunrise Charitable Trust Hospital, Indore",Trust / Charitable,Indore,Madhya Pradesh,Tier 2,Non-Network,165
