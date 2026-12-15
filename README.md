@@ -114,7 +114,7 @@ in Colab but may not display in GitHub's notebook preview.
 - Power BI or Tableau dashboard on the cleaned table
 
 ## Tools
-Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, statsmodels
+Python, pandas, NumPy, Matplotlib, Seaborn, Plotly.
 
 ## Author
 [GitHub](https://github.com/vaibhavshelkee10)
